@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=File Extension Fixer
+Comment=Batch fix incorrect file extensions using magic numbers
+Exec=file-extension-fixer
+Icon=io.github.khasmodai.FileExtensionFixer
+Terminal=false
+Type=Application
+Categories=Utility;FileTools;
+StartupNotify=true
